@@ -1,4 +1,13 @@
-# عينة مجانية: 3 سيناريوهات قصيرة لمتجر عطور
+# نصوص إعلانات عطور قصيرة — 3 سيناريوهات جاهزة للتصوير
+
+**Free to use — start with [`perfume-ad-scripts.md`](perfume-ad-scripts.md) in this repository.**
+Tool page: https://matya1406-coder.github.io/free-tools/3-17/ · Arabic: https://matya1406-coder.github.io/free-tools/ar/3-17/
+More free files: https://matya1406-coder.github.io/free-tools/smart-office/ · New free files first on Telegram: https://t.me/maktabak_alzaki
+
+> ملف مجاني جاهز للاستخدام داخل هذا المشروع، وملفات مجانية أكثر في
+> مكتبة مكتبك الذكي وقناة التيليجرام أعلاه.
+
+---
 
 ## طريقة الاستخدام والافتراضات
 
